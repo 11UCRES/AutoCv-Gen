@@ -1,0 +1,5 @@
+{
+  "name": "AutoCV Gen",
+  "description": "An AI-powered resume builder that transforms raw details into a professionally formatted CV using Google Gemini.",
+  "requestFramePermissions": []
+}
